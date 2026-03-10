@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Just Watts</string>
+    <string name="greeting">Bonjour</string>
+    <string name="current_label">Courant</string>
+    <string name="voltage_label">Voltage</string>
+    <string name="waiting">En attente...</string>
+</resources>
