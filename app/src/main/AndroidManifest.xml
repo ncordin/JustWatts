@@ -9,7 +9,7 @@
         android:supportsRtl="true"
         android:theme="@style/Theme.ChargePower">
         <activity
-            android:name=".MainActivity"
+            android:name="fr.bichu.chargepower.MainActivity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />

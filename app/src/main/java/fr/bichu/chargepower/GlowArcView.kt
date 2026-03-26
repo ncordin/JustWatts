@@ -1,4 +1,4 @@
-package com.example.chargepower
+package fr.bichu.chargepower
 
 import android.content.Context
 import android.graphics.Canvas
